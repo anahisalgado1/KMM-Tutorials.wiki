@@ -5,7 +5,7 @@ We will be working with the same Notes project.
 
 1. We will create the shared implementation dependency injection. Let’s create a package on `commonMain` named di.
 
-![Screenshot 2023-05-19 at 4.15.51.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d734509e-997e-424d-b397-8fd40dae2a27/Screenshot_2023-05-19_at_4.15.51.png)
+<img width="281" alt="Screenshot 2023-05-19 at 4 15 51" src="https://github.com/anahisalgado1/KMM-Tutorials/assets/104996791/3331ca84-9cdb-4eeb-881e-a41530e164fe">
 
 1. Into this package, we’ll create our `commonModule`, which will bring all common modules.
 
