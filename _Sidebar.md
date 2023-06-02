@@ -10,10 +10,10 @@
 
 * [Ktor](https://github.com/anahisalgado1/KMM-Tutorials/wiki/ktor)
   * [Installation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/ktor-installation)
-  * [Ktor](https://github.com/anahisalgado1/KMM-Tutorials/wiki/ktor-implementation)
+  * [Implementation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/ktor-implementation)
 
 * [MVI](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi)
   * [Installation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi-installation)
-  * [Installation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi-implementation)
+  * [Implementation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi-implementation)
 
 * [Helpful info](https://github.com/anahisalgado1/KMM-Tutorials/wiki/helpful_info)
