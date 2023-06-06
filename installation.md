@@ -10,13 +10,13 @@
   - Abrir el proyecto en Xcode
 
 - Proyecto Notas
- - Poner como subtemas lo demás
+  - Poner como subtemas lo demás
 
 - Proyecto Recetas
- - States
- - Use cases
- - Reposiroty
- - Ktor new way -- Andres
+  - States
+  - Use cases
+  - Reposiroty
+  - Ktor new way -- Andres
 
 
 
