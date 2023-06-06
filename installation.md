@@ -41,6 +41,12 @@ If you get an empty result, you’ll need to set your environment variable, [how
 ## KMM Android Studio Plugin
 
 You can install it from Android Studio start page on the left panel, select `Plugins`, or from an opened project you can press `Command+,` and select plugins from the left panel, then tap `Kotlin Multiplatform` into the search bar, and you’ll see the following plugin, press `Install`.
+| Start page | Project settings |
+| ---      | ---      |
+| <img width="400" height="326" alt="Screenshot 2023-06-06 at 12 57 51" src="https://github.com/anahisalgado1/KMM-Tutorials/assets/104996791/4a5eca82-b61a-411a-b743-53dceaf1be3f"> | <img width="492" height="356" alt="Screenshot 2023-06-06 at 13 03 19" src="https://github.com/anahisalgado1/KMM-Tutorials/assets/104996791/66616bd5-ff21-4054-ae66-af6dac604a43"> |
+
+
+
 
 - Preparación de Entorno de Desarrollo
   - Ruby 
