@@ -16,3 +16,4 @@
   * [Installation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi-installation)
   * [Implementation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi-implementation)
 * [Helpful info](https://github.com/anahisalgado1/KMM-Tutorials/wiki/helpful_info)
+* [Common errors](https://github.com/anahisalgado1/KMM-Tutorials/wiki/common_errors)
