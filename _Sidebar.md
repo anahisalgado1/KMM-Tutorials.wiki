@@ -16,4 +16,5 @@
   * [Installation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi-installation)
   * [Implementation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi-implementation)
 * [Helpful info](https://github.com/anahisalgado1/KMM-Tutorials/wiki/helpful_info)
+ * [Installation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/stop_using_gradle_buildSrc)
 * [Common errors](https://github.com/anahisalgado1/KMM-Tutorials/wiki/common_errors)
