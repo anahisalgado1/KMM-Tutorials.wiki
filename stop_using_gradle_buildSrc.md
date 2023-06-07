@@ -16,6 +16,6 @@ The impact depends on your logic within buildSrc, severity of editing it and als
 
 4. [Remote Gradle cache](https://docs.gradle.org/current/userguide/build_cache.html) is invalidated — If your project uses a shared remote cache, any change in buildSrc basically nukes the whole remote cache both for CI and engineers. A remote cache is typically used in large projects with long clean build times, therefore the impact can be huge.
 
-Look the post in the next link where you can find more information about it and multiple examples.
+Look at the post in the next link where you can find more information about it and multiple examples.
 
 ## **[Stop using Gradle buildSrc](https://proandroiddev.com/stop-using-gradle-buildsrc-use-composite-builds-instead-3c38ac7a2ab3)**
