@@ -21,4 +21,5 @@
   * [Why not use buildSrc](https://github.com/anahisalgado1/KMM-Tutorials/wiki/stop_using_gradle_buildSrc)
 * [Common errors](https://github.com/anahisalgado1/KMM-Tutorials/wiki/common_errors)
   * [Redeclaration: AppDatabase error](https://github.com/anahisalgado1/KMM-Tutorials/wiki/redeclaration_appDatabase_error)
+* [Compose](https://github.com/anahisalgado1/KMM-Tutorials/wiki/compose)
 
