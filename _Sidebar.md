@@ -1,6 +1,6 @@
 # Kotlin Multiplatform Mobile
 * [Installation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/installation)
-* Notes (Project)
+* [Notes (Project)](https://github.com/anahisalgado1/KMM-Tutorials/wiki/notes-project)
   * [SqlDelight](https://github.com/anahisalgado1/KMM-Tutorials/wiki/sqldelight)
     * [Installation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/sqldelight-installation)
     * [Implementation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/sqldelight-implementation)
