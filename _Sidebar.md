@@ -16,6 +16,8 @@
 * Important Topics to know
   * [MVI](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi)
   * [Compose](https://github.com/anahisalgado1/KMM-Tutorials/wiki/compose)
+  * Coroutines y Flows
+  * Flows & State
   * [Shared ViewModel](https://github.com/anahisalgado1/KMM-Tutorials/wiki/shared-view-model) (Work in progress)
 * [Helpful info](https://github.com/anahisalgado1/KMM-Tutorials/wiki/helpful_info)
   * [Kotlin Multiplatform libraries](https://github.com/anahisalgado1/KMM-Tutorials/wiki/Kotlin_Multiplatform_libraries)
