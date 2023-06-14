@@ -1,5 +1,11 @@
 # Kotlin Multiplatform Mobile
 * [Installation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/installation)
+* Important Topics to know
+  * [MVI](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi)
+  * [Compose](https://github.com/anahisalgado1/KMM-Tutorials/wiki/compose)
+  * Coroutines y Flows
+  * Flows & State
+  * [Shared ViewModel](https://github.com/anahisalgado1/KMM-Tutorials/wiki/shared-view-model) (Work in progress)
 * [Notes (Project)](https://github.com/anahisalgado1/KMM-Tutorials/wiki/notes-project)
   * [SqlDelight](https://github.com/anahisalgado1/KMM-Tutorials/wiki/sqldelight)
     * [Installation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/sqldelight-installation)
@@ -13,12 +19,6 @@
   * [Ktor](https://github.com/anahisalgado1/KMM-Tutorials/wiki/ktor) (Work in progress)
     * [Installation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/ktor-installation)
     * [Implementation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/ktor-implementation)
-* Important Topics to know
-  * [MVI](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi)
-  * [Compose](https://github.com/anahisalgado1/KMM-Tutorials/wiki/compose)
-  * Coroutines y Flows
-  * Flows & State
-  * [Shared ViewModel](https://github.com/anahisalgado1/KMM-Tutorials/wiki/shared-view-model) (Work in progress)
 * [Helpful info](https://github.com/anahisalgado1/KMM-Tutorials/wiki/helpful_info)
   * [Kotlin Multiplatform libraries](https://github.com/anahisalgado1/KMM-Tutorials/wiki/Kotlin_Multiplatform_libraries)
   * [Why not use buildSrc](https://github.com/anahisalgado1/KMM-Tutorials/wiki/stop_using_gradle_buildSrc)
