@@ -13,9 +13,10 @@
   * [Ktor](https://github.com/anahisalgado1/KMM-Tutorials/wiki/ktor) (Work in progress)
     * [Installation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/ktor-installation)
     * [Implementation](https://github.com/anahisalgado1/KMM-Tutorials/wiki/ktor-implementation)
-* [MVI](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi)
-* [Compose](https://github.com/anahisalgado1/KMM-Tutorials/wiki/compose)
-* [Shared ViewModel](https://github.com/anahisalgado1/KMM-Tutorials/wiki/shared-view-model) (Work in progress)
+* Important Topics to know
+  * [MVI](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi)
+  * [Compose](https://github.com/anahisalgado1/KMM-Tutorials/wiki/compose)
+  * [Shared ViewModel](https://github.com/anahisalgado1/KMM-Tutorials/wiki/shared-view-model) (Work in progress)
 * [Helpful info](https://github.com/anahisalgado1/KMM-Tutorials/wiki/helpful_info)
   * [Kotlin Multiplatform libraries](https://github.com/anahisalgado1/KMM-Tutorials/wiki/Kotlin_Multiplatform_libraries)
   * [Why not use buildSrc](https://github.com/anahisalgado1/KMM-Tutorials/wiki/stop_using_gradle_buildSrc)
