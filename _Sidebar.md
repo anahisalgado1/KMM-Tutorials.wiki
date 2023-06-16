@@ -3,7 +3,7 @@
 * Important Topics to know
   * [MVI](https://github.com/anahisalgado1/KMM-Tutorials/wiki/mvi)
   * [Compose](https://github.com/anahisalgado1/KMM-Tutorials/wiki/compose)
-  * Coroutines y Flows
+  * [Coroutines y Flows](https://github.com/anahisalgado1/KMM-Tutorials/wiki/Coroutines-and-Flows)
   * Flows & State
   * [Shared ViewModel](https://github.com/anahisalgado1/KMM-Tutorials/wiki/shared-view-model) (Work in progress)
 * [Notes (Project)](https://github.com/anahisalgado1/KMM-Tutorials/wiki/notes-project)
