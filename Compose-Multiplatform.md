@@ -84,26 +84,42 @@ pluginManagement {
 
 
 ```kotlin
-pluginManagement {
-    repositories {
+plugins {
+    ...
+    id("org.jetbrains.compose")
+}
+
+kotlin {
+    cocoapods {
         ...
-        maven("https://maven.pkg.jetbrains.space/public/p/compose/dev")
+        framework {
+            ...
+            isStatic = true
+        }
+        extraSpecAttributes["resources"] = "['src/commonMain/resources/**', 'src/iosMain/resources/**']"
     }
 
-    plugins {
-        val kotlinVersion = extra["kotlin.version"] as String
-        val agpVersion = extra["agp.version"] as String
-        val composeVersion = extra["compose.version"] as String
+    sourceSets {
+        val commonMain by getting {
+            dependencies {
+                ...
+                implementation(compose.runtime)
+                implementation(compose.foundation)
+                implementation(compose.material)
+                @OptIn(org.jetbrains.compose.ExperimentalComposeLibrary::class)
+                implementation(compose.components.resources)
+            }
+        }
+}
 
-        kotlin("jvm").version(kotlinVersion)
-        kotlin("multiplatform").version(kotlinVersion)
-        kotlin("android").version(kotlinVersion)
+android {
+    ...
 
-        id("com.android.application").version(agpVersion)
-        id("com.android.library").version(agpVersion)
+    sourceSets["main"].manifest.srcFile("src/androidMain/AndroidManifest.xml")
+    sourceSets["main"].res.srcDirs("src/androidMain/res")
+    sourceSets["main"].resources.srcDirs("src/commonMain/resources")
 
-        id("org.jetbrains.compose").version(composeVersion)
-    }
+    ...
 }
 ```
 
