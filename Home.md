@@ -16,6 +16,9 @@ El compilador de Kotlin convierte el código de Kotlin en un IR (Intermediate Re
 
 Entonces, lo único que necesitamos para desarrollar apps con KMM es necesario utilizar librerías que son 100% Kotlin, aquí un [listado de librerías](https://github.com/AAkira/Kotlin-Multiplatform-Libraries) que son compatibles con KMM.
 
+<img width="400" src="https://github.com/anahisalgado1/KMM-Tutorials/blob/main/images/kmm-2.png">
+
+
 ### Estructura KMM
 
 Cuando generamos una aplicación Kotlin Multiplatform nos genera una estructura la cual contiene dos modulos los cuales son androidApp el cual es la aplicación Android, el modulo shared que será utlizado por ambas plataformas y una carpeta llamada iosApp, la cual contiene una aplicación pura de iOS. La estructura del proyecto se vería así.
@@ -29,6 +32,9 @@ MyKmmProject
       |- iosMain
     |- iosApp
 ```
+
+<img width="400" src="https://github.com/anahisalgado1/KMM-Tutorials/blob/main/images/kmm-3.png">
+
 
 ### androidApp
 
@@ -86,6 +92,8 @@ Existen dos nuevas palabras reservadas en Kotlin para poder unir las implementac
 
 - expect: permite declarar la abstracción que esperamos.
 - actual: define la implementación de dicha abstracción en cada una de las plataformas
+
+<img width="500" src="https://github.com/anahisalgado1/KMM-Tutorials/blob/main/images/kmm-4.png">
 
 Por ejemplo:
 
