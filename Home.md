@@ -2,7 +2,7 @@
 
 Kotlin MultiPlatform Mobile, a diferencia de frameworks como Flutter o ReactNative, no está enfocada en el desarrollo de la UI compartida, más bien, sus esfuerzos están centralizados en permitir que la capa de `lógica de negocio` y de `datos` de nuestras aplicaciones sea compartida entre las diferentes plataformas empleando `clean arquitecture`, y por separado definir la UI para cada una de éstas.
 
-<img width="648" height="364" alt="Screenshot 2023-06-06 at 12 57 51" src="https://github.com/anahisalgado1/KMM-Tutorials/assets/104996791/c1039e39-7ef3-4e30-9a5e-b01e0f62acad">
+<img width="648" height="364" alt="Screenshot 2023-06-06 at 12 57 51" src="https://github.com/anahisalgado1/KMM-Tutorials/blob/main/images/kmm-1.png">
 <br /><br />
 Esto ahorra mucho tiempo de desarrollo y entendimiento del proyecto, dado que se tiene el mismo core de desarrolladores para la capa lógica de la aplicación y se tiene a especialistas de UI de cada plataforma, dado que la experiencia de UI es diferente para cada plataforma.
 
