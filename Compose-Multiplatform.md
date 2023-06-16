@@ -1,5 +1,6 @@
 # Platforms Supported
 
+<img width="958" alt="Screenshot 2023-06-15 at 23 15 52" src="https://github.com/anahisalgado1/KMM-Tutorials/assets/109400271/0dd28237-64b1-4149-96d3-5216bb07144d">
 
 
 - [Official Site](https://www.jetbrains.com/lp/compose-multiplatform/)
