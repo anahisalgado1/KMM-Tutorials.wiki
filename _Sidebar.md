@@ -26,8 +26,7 @@
   * Ktor
   * SQL Delight
   * under construction
-* Compose Multiplatform
-  * Anahi's talk - under construction
+* [Compose Multiplatform](https://github.com/anahisalgado1/KMM-Tutorials/wiki/Compose-Multiplatform)
 * [Helpful info](https://github.com/anahisalgado1/KMM-Tutorials/wiki/helpful_info)
   * [Kotlin Multiplatform libraries](https://github.com/anahisalgado1/KMM-Tutorials/wiki/Kotlin_Multiplatform_libraries)
   * [Why not use buildSrc](https://github.com/anahisalgado1/KMM-Tutorials/wiki/stop_using_gradle_buildSrc)
