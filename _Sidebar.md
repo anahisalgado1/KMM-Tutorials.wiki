@@ -33,4 +33,5 @@
 * [Common errors](https://github.com/anahisalgado1/KMM-Tutorials/wiki/common_errors)
   * [Redeclaration: AppDatabase error](https://github.com/anahisalgado1/KMM-Tutorials/wiki/redeclaration_appDatabase_error)
 
-
+# iOS
+* [Static Libraries](https://github.com/anahisalgado1/KMM-Tutorials/wiki/ios-static-libraries) (Work in progress)
